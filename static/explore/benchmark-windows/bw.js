@@ -1,4 +1,4 @@
-/* Shared model + chrome for the "Limits to Longer Benchmark Windows" explorable.
+/* Shared model + chrome for the "How Long Should FX Benchmark Windows Be?" explorable.
    Model: Galati & Gaudiosi (2026), eqs. 14-25, 34, 44, 46, 70, 75, 76, 82, 86. No external requests. */
 (function () {
   'use strict';

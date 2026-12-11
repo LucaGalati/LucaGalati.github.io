@@ -1,7 +1,7 @@
 ---
 # generated-by: gen_content.py
-title: "Limits to Longer Benchmark Windows"
-date: 2026-01-01
+title: "How Long Should FX Benchmark Windows Be?"
+date: 2026-12-01
 authors: ["Luca Galati", "Robert Gaudiosi"]
 publication_types: ["report"]
 publication: "Working paper"
@@ -17,7 +17,8 @@ areas: ["fx-benchmarks"]
 tags: ["fx", "benchmarks", "fixing window", "wm/r", "dealer hedging"]
 group: "fx-benchmarks"
 weight: 3
-abstract: "This paper studies the optimal length of an FX benchmark fixing window. A client trades with a dealer at a benchmark calculated over a specified time window, while the dealer hedges before and during the fix. A longer window dilutes transient price impact of dealer trades and reduces execution costs, but increases client transaction cost risk and dealer tracking risk, which is passed back to the client through competitive participation fees. Balancing these effects generates a finite, interior client-optimal window, including when the dealer chooses its execution strategy endogenously. The framework is extended to four objectives of benchmark design: client transaction costs, dealer risk-adjusted utility, benchmark representativeness, and benchmark attainability, and combined in a benchmark-administrator objective. Calibrating the model to GBP/USD and AUD/USD tick data shows that optimal window length varies with market conditions and currency characteristics, with longer windows favoured when transient impact is high and shorter windows when volatility is elevated. Across objectives, market states, and currencies, the industry-standard five-minute window emerges as a robust compromise."
+url_ssrn: "https://www.ssrn.com/abstract=7800007"
+abstract: "This paper develops a theoretical framework for determining the optimal length of an FX benchmark fixing window. While longer windows can reduce the influence of transient price impact and lower execution costs, they also increase benchmark-price uncertainty and replication risk. We characterise the optimal window from the perspectives of benchmark representativeness, benchmark attainability, client transaction costs and dealer risk-adjusted utility, allowing trading behaviour to respond endogenously to benchmark design. Calibrating the model to two years of GBP/USD and AUD/USD tick data, we find substantial variation in optimal window lengths across currencies and market conditions. While longer windows can improve outcomes under typical market conditions, shorter windows can limit welfare losses under adverse conditions. Across the competing objectives and market conditions examined, a five-minute window provides a reasonable balance."
 events:
   - name: "16th Workshop on Exchange Rates"
     organizer: "CEPR and Hong Kong Institute for Monetary and Financial Research (HKIMR)"
