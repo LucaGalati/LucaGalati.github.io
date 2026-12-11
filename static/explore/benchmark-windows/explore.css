@@ -1,7 +1,7 @@
 /* Explorable: Limits to Longer Benchmark Windows — shared identity for lucagalati.com explorables.
    Fonts are the site's own latin subsets; glyphs outside them (Greek, √, ←) fall back to the families named below. */
-@font-face { font-family: "Vollkorn"; src: url("../../fonts/vollkorn-latin-wght-normal.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
-@font-face { font-family: "Vollkorn"; src: url("../../fonts/vollkorn-latin-wght-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Alegreya"; src: url("../../fonts/alegreya-latin-wght-normal.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Alegreya"; src: url("../../fonts/alegreya-latin-wght-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
 @font-face { font-family: "Geist"; src: url("../../fonts/geist-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 
 :root {
@@ -14,7 +14,7 @@
   --border: #D9D6CE;
   --link: #003262;
   --gold-tint: #FBEFC8;
-  --serif: "Vollkorn", Georgia, "Times New Roman", serif;
+  --serif: "Alegreya", Georgia, "Times New Roman", serif;
   --ui: "Geist", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   color-scheme: light dark;
 }

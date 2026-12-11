@@ -2,15 +2,15 @@
    Shared identity of lucagalati.com explorables. Self-hosted fonts, no external requests. */
 
 @font-face {
-  font-family: "Vollkorn";
-  src: url("../../fonts/vollkorn-latin-wght-normal.woff2") format("woff2");
+  font-family: "Alegreya";
+  src: url("../../fonts/alegreya-latin-wght-normal.woff2") format("woff2");
   font-weight: 400 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Vollkorn";
-  src: url("../../fonts/vollkorn-latin-wght-italic.woff2") format("woff2");
+  font-family: "Alegreya";
+  src: url("../../fonts/alegreya-latin-wght-italic.woff2") format("woff2");
   font-weight: 400 900;
   font-style: italic;
   font-display: swap;
@@ -38,7 +38,7 @@
   --focus: #003262;
   --eth: #003262;
   --btc: #7A7468;
-  --serif: "Vollkorn", Georgia, "Times New Roman", serif;
+  --serif: "Alegreya", Georgia, "Times New Roman", serif;
   --sans: "Geist", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
   --radius: 3px;
   --bar-h: 56px;

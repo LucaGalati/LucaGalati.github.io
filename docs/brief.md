@@ -43,6 +43,7 @@ Regole: l'oro è solo riempimento o contorno, mai testo su chiaro (contrasto 1,7
 - Titoli (nome, h1–h3, titoli dei paper) e testo corrente (abstract, bio, corsi): **Vollkorn** variabile 400–900 con corsivo (Friedrich Althausen, SIL OFL). Nome ~46–50px peso 500, h2 ~24px, corpo 17px / 1,6, misura ≤ 62ch.
 - Menu, metadati, bottoni, badge, tab, filtri, righe CV, footer: **Geist** variabile 100–900 con corsivo (Vercel, SIL OFL). Menu 12,5px maiuscole con tracking 0,11em; metadati 14,5px; cifre `tabular-nums`.
 - Scelta finale del 2 novembre 2026, al posto di Instrument Serif + Instrument Sans (provino 2, coppia 02) dopo un ripensamento sui provini: Luca "preferisce" Vollkorn + Geist; gli piacciono anche Alegreya + Alegreya Sans, Brygada 1918 + Onest e Funnel Display + Funnel Sans (alternative pronte se si vuole cambiare registro).
+- Dall'11 dicembre 2026 il serif è **Alegreya** (variabile 400–900 con corsivo, Huerta Tipográfica, SIL OFL) al posto di Vollkorn, provata in anteprima e approvata da Luca; Geist invariato. Vale anche per i 25 Esplorabili. File e licenza in `static/fonts/`.
 - Self-hosting obbligatorio (sentenza LG München 2022 su Google Fonts remoti): woff2 in `static/fonts/`, `@font-face` con `font-display: swap`, nessuna richiesta a fonts.googleapis.com.
 - Registro "serio" scelto sul provino 2: pesi medi e non bold, molta aria, filetti sottili al posto delle card, badge JMP in contorno oro con testo maiuscolo spaziato, colonna stretta.
 

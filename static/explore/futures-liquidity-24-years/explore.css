@@ -1,8 +1,8 @@
 /* explore.css: the visual identity of this explorable on lucagalati.com.
    Fonts are self-hosted by the site; nothing here reaches the network. */
 
-@font-face { font-family: "Vollkorn"; src: url("../../fonts/vollkorn-latin-wght-normal.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
-@font-face { font-family: "Vollkorn"; src: url("../../fonts/vollkorn-latin-wght-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Alegreya"; src: url("../../fonts/alegreya-latin-wght-normal.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Alegreya"; src: url("../../fonts/alegreya-latin-wght-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
 @font-face { font-family: "Geist"; src: url("../../fonts/geist-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 
 :root {
@@ -21,7 +21,7 @@
   --cta-fg: #FCFBF8;
   --on-gold: #1C1C1A;
   --focus: #003262;    /* focus ring, current dot, slider thumb: gold is below 3:1 on paper, so blue in light mode */
-  --serif: "Vollkorn", Georgia, "Times New Roman", serif;
+  --serif: "Alegreya", Georgia, "Times New Roman", serif;
   --sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
   --bar-h: 56px;
 }
@@ -73,8 +73,8 @@ a:hover { text-decoration-thickness: 2px; }
 kbd { font-family: var(--sans); font-size: .72rem; border: 1px solid var(--border); border-radius: 3px; padding: 0 .35em; margin-left: .35em; }
 sub, sup { font-size: .7em; line-height: 0; }
 ol, ul { padding-left: 1.2em; }
-/* Vollkorn's figures are old-style, so a "1" reads like a small "I": formulas and ranges use Geist's lining figures,
-   and the slides' running text, dense with numbers, switches Vollkorn to its own lining figures */
+/* Alegreya's figures are old-style, so a "1" reads like a small "I": formulas and ranges use Geist's lining figures,
+   and the slides' running text, dense with numbers, switches Alegreya to its own lining figures */
 .num { font-family: var(--sans); font-size: .9em; white-space: nowrap; }
 .deck, .hub-main { font-variant-numeric: lining-nums; }
 

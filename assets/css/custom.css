@@ -30,7 +30,7 @@
   --color-owner-text: var(--color-accent);
 
   --font-sans: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-serif: "Vollkorn", Georgia, "Times New Roman", serif;
+  --font-serif: "Alegreya", Georgia, "Times New Roman", serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
 
   --radius: 3px;
@@ -225,7 +225,7 @@ h1, h2, h3,
   color: var(--color-accent);
 }
 
-/* Running text is set in Vollkorn too (owner's pick): abstracts, bio, course
+/* Running text is set in Alegreya too (owner's pick): abstracts, bio, course
    descriptions, the homepage intro. Interface text stays in Geist. */
 .prose,
 .hero__intro,

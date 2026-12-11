@@ -1,15 +1,15 @@
 /* Free — explorable of Galati (2024). Shared styles for every deck. No external requests. */
 
 @font-face {
-  font-family: "Vollkorn";
-  src: url("../../fonts/vollkorn-latin-wght-normal.woff2") format("woff2");
+  font-family: "Alegreya";
+  src: url("../../fonts/alegreya-latin-wght-normal.woff2") format("woff2");
   font-weight: 400 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Vollkorn";
-  src: url("../../fonts/vollkorn-latin-wght-italic.woff2") format("woff2");
+  font-family: "Alegreya";
+  src: url("../../fonts/alegreya-latin-wght-italic.woff2") format("woff2");
   font-weight: 400 900;
   font-style: italic;
   font-display: swap;
@@ -42,7 +42,7 @@
   --s1: #003262;
   --s2: #5B82B2;
   --s3: #858178;
-  --serif: "Vollkorn", Georgia, "Times New Roman", serif;
+  --serif: "Alegreya", Georgia, "Times New Roman", serif;
   --sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 @media (prefers-color-scheme: dark) {

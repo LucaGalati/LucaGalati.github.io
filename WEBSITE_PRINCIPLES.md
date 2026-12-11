@@ -59,7 +59,7 @@ Keep Blox's `site_head` (Tailwind compile, SEO, favicon from `assets/media/icon.
 | `_partials/components/search-modal.html` | Overrides Blox's Alpine modal: Pagefind imported with `relURL` and only on first open; Google `site:` fallback when the bundle fails. |
 | `_partials/hooks/head-end/analytics.html` | Cloudflare beacon only when `params.analytics.cloudflare_token` is non-empty. |
 | `_partials/hooks/head-end/discovery.html` | `<meta name="generator">` and homepage Person JSON-LD, gated by `params.mysite.discovery`. |
-| `_partials/hooks/head-end/fonts.html` | `@font-face` for Vollkorn and Geist, URLs via `relURL`, two `preload` links. |
+| `_partials/hooks/head-end/fonts.html` | `@font-face` for Alegreya and Geist, URLs via `relURL`, two `preload` links. |
 | `_partials/hooks/head-end/scholarly.html` | `citation_*` meta and ScholarlyArticle JSON-LD on paper pages; theses get `citation_dissertation_institution` instead of `citation_journal_title` and a `Thesis` JSON-LD with `inSupportOf` = `degree`. |
 
 UI strings live in `i18n/en.yaml`; templates call `i18n` with a `default` fallback, so a missing key never breaks the build.
@@ -126,9 +126,9 @@ Everything visual is in `assets/css/custom.css`, which starts with the tokens, e
 | `--color-on-gold` | `#003262` | `#0B1A2E` |
 | `--color-border` / `--color-border-strong` | `#D9D6CE` / `#C7C3B9` | `#23395A` / `#2E4768` |
 
-Plus `--font-serif` (`"Vollkorn", Georgia, "Times New Roman", serif`), `--font-sans` (`"Geist", system-ui, …`), `--font-mono`, `--radius: 3px`, `--nav-h: 56px`, `--tabs-h: 48px`, `--gutter`. Blox's `--color-primary-50…950` scale is remapped onto the tokens so no Tailwind blue survives.
+Plus `--font-serif` (`"Alegreya", Georgia, "Times New Roman", serif`), `--font-sans` (`"Geist", system-ui, …`), `--font-mono`, `--radius: 3px`, `--nav-h: 56px`, `--tabs-h: 48px`, `--gutter`. Blox's `--color-primary-50…950` scale is remapped onto the tokens so no Tailwind blue survives.
 
-- Type: Vollkorn (variable 400–900, italic) for the name, h1–h3, paper titles and running text (abstracts, bio, course descriptions, 17px/1.6); Geist (variable 100–900, italic) for navigation, metadata, buttons, badges, tabs, filters, data rows, CV rows and the footer. Self-hosted woff2 in `static/fonts/` (latin and latin-ext subsets, `font-display: swap`), declared in `hooks/head-end/fonts.html` with `relURL`; only the stacks live in the CSS.
+- Type: Alegreya (variable 400–900, italic) for the name, h1–h3, paper titles and running text (abstracts, bio, course descriptions, 17px/1.6); Geist (variable 100–900, italic) for navigation, metadata, buttons, badges, tabs, filters, data rows, CV rows and the footer. Self-hosted woff2 in `static/fonts/` (latin and latin-ext subsets, `font-display: swap`), declared in `hooks/head-end/fonts.html` with `relURL`; only the stacks live in the CSS.
 - Register ("serious"): weights 400–500 for display; journal names are the one bold element in a citation (`<b>` in rows and on the paper page); name 44–50px; h2 24px; nav 12.5px uppercase, letter-spacing 0.11em, weight 500; metadata 14–14.5px muted; running text fills the content column; content width 1100px; hairline rules instead of cards; no shadows; radius 3px; `prefers-reduced-motion` respected.
 - Gold: used sparingly as a mark, never as a surface and never as running text on the light background. Where it appears: the owner's name in author lists (`.author--owner`), the JMP badge outline, the active tab underline, and small accents such as the Explore button, the map's highlighted nodes and a few rules. Each gold rule in `custom.css` sits in its own commented block so a touch can be added or removed in one place.
 - Portrait: `assets/images/luca-galati-portrait.jpg`, 660×880 (3:4), rendered at 160×213 in the hero (`.Fill "480x640 Center q85"`, `.hero__photo`, width in `--hero-photo`) and at 240×320 on the Bio page (`.Fill "660x880 Center q85"`, `.bio__photo`); both sizes are set in CSS, not in a scoped style. The monogram span is the fallback when the file is missing.

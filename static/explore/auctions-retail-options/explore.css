@@ -2,8 +2,8 @@
    Self-hosted fonts only; no external requests. Charts are drawn by explore.js at their real
    pixel width, so SVG font sizes below are rendered sizes. */
 
-@font-face{font-family:"Vollkorn";src:url("../../fonts/vollkorn-latin-wght-normal.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
-@font-face{font-family:"Vollkorn";src:url("../../fonts/vollkorn-latin-wght-italic.woff2") format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Alegreya";src:url("../../fonts/alegreya-latin-wght-normal.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Alegreya";src:url("../../fonts/alegreya-latin-wght-italic.woff2") format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
 @font-face{font-family:"Geist";src:url("../../fonts/geist-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 
 :root{
@@ -16,7 +16,7 @@
   --line:#D9D6CE;
   --link:#003262;
   --accent:#003262;
-  --serif:"Vollkorn",Georgia,"Times New Roman",serif;
+  --serif:"Alegreya",Georgia,"Times New Roman",serif;
   --sans:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light dark;
 }

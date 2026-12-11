@@ -134,7 +134,7 @@
     var head = el('div', 'map-head');
     if (kind) head.appendChild(el('span', 'map-kind', kind));
     var title = el('a', 'map-deck-title');
-    /* deck titles are trusted constants; their digits are set in Geist, since Vollkorn's 1 reads as an l */
+    /* deck titles are trusted constants; their digits are set in Geist, since Alegreya's 1 reads as an l */
     title.innerHTML = deck.title.replace(/\d+/g, '<span class="num">$&</span>');
     title.href = deck.file; /* no hash: the deck resumes where the reader left it */
     head.appendChild(title);

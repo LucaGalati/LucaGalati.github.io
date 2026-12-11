@@ -1,8 +1,8 @@
 /* explore.css: the visual identity of this explorable on lucagalati.com.
    Fonts are self-hosted by the site; nothing here reaches the network. */
 
-@font-face { font-family: "Vollkorn"; src: url("../../fonts/vollkorn-latin-wght-normal.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
-@font-face { font-family: "Vollkorn"; src: url("../../fonts/vollkorn-latin-wght-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Alegreya"; src: url("../../fonts/alegreya-latin-wght-normal.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Alegreya"; src: url("../../fonts/alegreya-latin-wght-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
 @font-face { font-family: "Geist"; src: url("../../fonts/geist-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 
 :root {
@@ -21,7 +21,7 @@
   --cta-fg: #FCFBF8;
   --on-gold: #1C1C1A;
   --focus: #003262;    /* focus ring, current dot, slider thumb: gold is below 3:1 on paper, so blue in light mode */
-  --serif: "Vollkorn", Georgia, "Times New Roman", serif;
+  --serif: "Alegreya", Georgia, "Times New Roman", serif;
   --sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
   --bar-h: 56px;
 }
@@ -54,7 +54,7 @@ body {
   font-family: var(--serif);
   font-weight: 400;
   line-height: 1.55;
-  /* Vollkorn's default figures are old-style, where "1" reads like a small capital "I": lining figures everywhere */
+  /* Alegreya's default figures are old-style, where "1" reads like a small capital "I": lining figures everywhere */
   font-variant-numeric: lining-nums;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
