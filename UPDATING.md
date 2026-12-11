@@ -241,7 +241,7 @@ All 31 links were checked on 5 November 2026: for each name one search looked fo
 
 ## Hidden working papers
 
-`draft: true` keeps a paper out of the site while the file stays in the repo. One is hidden now: `motif-price-leadership`. To publish one: set `draft: false`, add the abstract and links, and add the slug to `data/research_areas.json` (it then also appears on the homepage map).
+`draft: true` keeps a paper out of the site while the file stays in the repo. Two are hidden now: `motif-price-leadership` (never published) and `auctions-retail-options` (taken off the site on 11 December 2026 until an updated version is ready; its explore page is kept out of the build by the `! explore/auctions-retail-options/**` line under `module.mounts` in `hugo.yaml`). To publish one: set `draft: false`, check the abstract and links, make sure the slug is in `data/research_areas.json` (it then also appears on the homepage map), and for `auctions-retail-options` delete that line in `hugo.yaml` so the explore page comes back.
 
 ## Resources section
 

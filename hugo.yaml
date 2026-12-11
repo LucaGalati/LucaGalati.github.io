@@ -17,6 +17,7 @@ module:
       target: static
       files:
         - "! **/plan.md"   # design notes of the explore pages stay out of the published site
+        - "! explore/auctions-retail-options/**"   # hidden with its paper (draft) until the owner republishes it
 
 build:
   buildStats:
