@@ -238,6 +238,15 @@ h1, h2, h3,
   line-height: 1.6;
 }
 
+/* Abstracts and the Teaching page read in Geist (owner's note of 11 December 2026). */
+.paper__abstract p,
+.teaching .prose p,
+.course__desc,
+.course__desc p {
+  font-family: var(--font-sans);
+  font-size: 17px;
+}
+
 /* Running text is justified and hyphenated, like a paper (owner's note): bio, teaching,
    abstracts, the homepage intro. Phone-width columns stay ragged: justified lines that
    short open rivers. */
@@ -1546,7 +1555,8 @@ pre.bibtex {
    16. Paper page: presentations and awards; Bio "Other presentations"
    -------------------------------------------------------------------------- */
 .paper__events,
-.paper__awards {
+.paper__awards,
+.paper__media {
   margin: 1.75rem 0;
 }
 

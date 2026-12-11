@@ -87,6 +87,7 @@ What each field does:
 | `url_presentation` | Full URL of a talk's own page (a recorded seminar, say). Produces the "Presentation" button right after "Explore the paper" on the paper page and on the list rows. Currently on `options-trading-floors` (The Microstructure Exchange, 13 October 2026). |
 | `abstract` | Shown under "Abstract" on the paper page and searched by the Research page filter. An empty abstract hides the Abstract button. |
 | `events` | Optional list of presentations, shown under "Presented at" on the paper page, below the abstract. Each item has `name`, `organizer`, `city`, `country`, `online` and renders as "Name, Organizer, City, Country"; `online: true` replaces city and country with "online"; empty fields are skipped. An optional `url` (the talk's own page, with its recording or slides) turns the name into a link. Newest first by convention. Omit the key (or leave the list empty) and the section disappears. |
+| `media` | Optional list of press coverage, shown under "Media coverage" on the paper page, after the presentations and awards. Each item has `title`, `outlet`, `date` (free text) and `url`; the title links out. |
 | `draft` | `true` hides the paper from the site entirely (no page, no list, no search). |
 
 Then add the slug to the right area in `data/research_areas.json` so it appears on the homepage (see "Research areas"). The Research page picks it up without that step; give it `group` and `weight` so it lands in the right place (a new working paper takes `weight: 1` and every other row moves down by one).

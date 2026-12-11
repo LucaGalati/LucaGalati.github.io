@@ -101,6 +101,7 @@ with: "with"
 # Presentations (paper pages and the Bio "Other presentations" section)
 presented_at: "Presented at"
 awards: "Awards"
+media_coverage: "Media coverage"
 online: "online"
 other_presentations: "Other presentations"
 

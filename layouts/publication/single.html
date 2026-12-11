@@ -87,6 +87,17 @@
     </section>
     {{- end }}
 
+    {{- with .Params.media }}
+    <section class="paper__media">
+      <h2>{{ i18n "media_coverage" | default "Media coverage" }}</h2>
+      <ul class="events">
+        {{- range . }}
+        <li class="event"><a class="event__name" href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>{{ with .outlet }}, {{ . }}{{ end }}{{ with .date }}, {{ . }}{{ end }}</li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+
     {{- with .Content }}
     <div class="prose">{{ . }}</div>
     {{- end }}
