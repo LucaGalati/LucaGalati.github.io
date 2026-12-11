@@ -25,4 +25,14 @@ events:
     city: "Sydney"
     country: "Australia"
     online: false
+  - name: "Workshop"
+    organizer: "Macquarie University"
+    city: "Sydney"
+    country: "Australia"
+    online: false
+  - name: "Workshop"
+    organizer: "London Stock Exchange Group (LSEG)"
+    city: "London"
+    country: "United Kingdom"
+    online: false
 ---
