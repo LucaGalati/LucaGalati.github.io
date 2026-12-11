@@ -20,19 +20,9 @@ weight: 3
 url_ssrn: "https://www.ssrn.com/abstract=7800007"
 abstract: "This paper develops a theoretical framework for determining the optimal length of an FX benchmark fixing window. While longer windows can reduce the influence of transient price impact and lower execution costs, they also increase benchmark-price uncertainty and replication risk. We characterise the optimal window from the perspectives of benchmark representativeness, benchmark attainability, client transaction costs and dealer risk-adjusted utility, allowing trading behaviour to respond endogenously to benchmark design. Calibrating the model to two years of GBP/USD and AUD/USD tick data, we find substantial variation in optimal window lengths across currencies and market conditions. While longer windows can improve outcomes under typical market conditions, shorter windows can limit welfare losses under adverse conditions. Across the competing objectives and market conditions examined, a five-minute window provides a reasonable balance."
 events:
-  - name: "16th Workshop on Exchange Rates"
-    organizer: "CEPR and Hong Kong Institute for Monetary and Financial Research (HKIMR)"
-    city: "Hong Kong"
-    country: "China"
-    online: false
   - name: "The 2026 Sydney Banking and Financial Stability Conference (SBFC)"
     organizer: "University of Sydney Business School"
     city: "Sydney"
     country: "Australia"
-    online: false
-  - name: "The Full FX London 2026"
-    organizer: "The Full FX, the independent voice of FX industry"
-    city: "London"
-    country: "UK"
     online: false
 ---
