@@ -105,3 +105,4 @@ Terza serie di note, stesso giorno:
 ## Pubblicazione
 
 Il Sito è online dal 5 novembre 2026 a https://lucagalati.github.io/, dal repo pubblico `LucaGalati/LucaGalati.github.io` (ramo `main`, deploy GitHub Actions). Resta da fare il dominio: comprare `lucagalati.com` su Cloudflare (lo fa Luca), poi `static/CNAME`, `baseURL` e i record DNS (procedura in `UPDATING.md`); l'indirizzo github.io rimanderà al dominio.
+- 11 dicembre 2026: CV di dicembre caricato (PDF sostituito). In Bio entrano il DFG Research Group Grant 2027-2030 e il PostDoc Support Fund 2026 (€ 1.000), Journal of Financial Stability fra le riviste; sul paper FX il seminario Macquarie prende il nome dal CV; via la doppia voce Ghent sul paper FTX; il paper motif (nascosto) prende il titolo nuovo.

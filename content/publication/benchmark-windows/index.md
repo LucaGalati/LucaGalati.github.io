@@ -30,7 +30,7 @@ events:
     city: "Sydney"
     country: "Australia"
     online: false
-  - name: "Workshop"
+  - name: "Department of Applied Finance Seminar Series"
     organizer: "Macquarie University"
     city: "Sydney"
     country: "Australia"

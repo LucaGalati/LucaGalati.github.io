@@ -179,8 +179,22 @@
   ],
   "honors": [
     {
+      "year": "2027-2030",
+      "year_inherited": false,
+      "title": "Market-Technology Research Group Grant",
+      "organization": "German Research Foundation (DFG)",
+      "amount": "€ 3,700,000"
+    },
+    {
       "year": 2026,
       "year_inherited": false,
+      "title": "PostDoc Support Fund - LMU Excellent",
+      "organization": "LMU Munich School of Management",
+      "amount": "€ 1,000"
+    },
+    {
+      "year": 2026,
+      "year_inherited": true,
       "title": "AMASES Doctoral Award for the best single-authored published paper from a Doctoral Dissertation",
       "organization": "Association for Mathematics Applied to Social and Economic Science",
       "amount": "€ 500"
@@ -424,6 +438,7 @@
   ],
   "peer_review": [
     "Journal of Money, Credit & Banking",
+    "Journal of Financial Stability",
     "British Accounting Review",
     "Public Management Review",
     "International Review of Financial Analysis",

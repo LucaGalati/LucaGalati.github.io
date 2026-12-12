@@ -1,6 +1,6 @@
 ---
 # generated-by: gen_content.py
-title: "Price Discovery Beyond the First Link: A Motif-Based Measure of the Price Leadership Share"
+title: "Price Discovery via Network Motifs"
 date: 2026-01-01
 authors: ["Riccardo De Blasis", "Luca Galati", "Rossana Mastrandrea"]
 publication_types: ["report"]

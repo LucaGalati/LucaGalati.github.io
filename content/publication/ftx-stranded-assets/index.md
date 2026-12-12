@@ -26,9 +26,4 @@ events:
     city: "Ghent"
     country: "Belgium"
     online: false
-  - name: "2nd Spring Workshop on Fintech 2023"
-    organizer: "Future Finance and Economics Association & Ghent University (Universiteit Gent)"
-    city: "Ghent"
-    country: "Belgium"
-    online: false
 ---
